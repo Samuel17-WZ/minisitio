@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+header{
+    padding: 5px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    font-family: Open Sans;
+}
+footer{
+    background-color: black;
+    color: aliceblue;
+    padding: 10px;
+}
+.seccion-datos{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    margin: 25px;
+}
+h2{
+    margin: 25px;
+}
+#imagen-datos{
+    width: 100%;
+}
+a{
+    text-decoration: none;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin: 25px;
+    border-radius: 15px;
+}
+a:hover{
+    background-color: orangered;
+}
+.seccion-banner{
+   background-image:url("https://www.exitlag.com/blog/wp-content/uploads/2025/04/Clash-Royale-tier-list-2025_-top-card-rankings-and-evolution-strategies-revealed.webp");
+   background-size: 100% 100%;
+   background-attachment: fixed;
+   background-repeat: no-repeat ;
+   height: 300px;
+   
+}
+.seccion-destacados{
+    display: grid;
+    padding: 15px;
+    background-color: red;
+    color: white;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 10px;
+    gap: 10px;
+}
+.caja-destacada{
+    padding: 5px;
+    text-align: center;
+}
+.caja-destacada:hover{
+    background-color: orangered;
+    font-style: italic;
+}
